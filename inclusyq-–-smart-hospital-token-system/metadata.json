@@ -1,0 +1,7 @@
+{
+  "name": "InclusyQ – Smart Hospital Token System",
+  "description": "An accessible and inclusive smart hospital token management system designed for patients and healthcare providers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
